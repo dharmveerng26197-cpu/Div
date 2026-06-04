@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Replica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+  /* Reset and Center Body */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #242526;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Card Wrapper */
+.card-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Orange Top Bar */
+.header-bar {
+    background-color: #e67e22;
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 10px;
+    letter-spacing: 1px;
+}
+
+/* Dark Blue Content Section */
+.main-content {
+    background-color: #0d2c4d;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Heading 1 White Block */
+.heading-one {
+    background-color: #ffffff;
+    color: #000000;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 6px 35px;
+    margin-bottom: 15px;
+}
+
+/* Description Text */
+.description {
+    color: #ffffff;
+    font-size: 0.65rem;
+    line-height: 1.4;
+    max-width: 90%;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+/* Outer Wrapper for Inner Layout Visuals */
+.inner-mockup {
+    background-color: #ffffff;
+    width: 110px;
+    height: 75px;
+    padding: 4px;
+    display: flex;
+    gap: 4px;
+}
+
+.mockup-left {
+    width: 70%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3px;
+}
+
+.square-thumb {
+    background-color: #e67e22;
+    border-radius: 2px;
+}
+
+.square-thumb:nth-child(even) {
+    background-color: #176385;
+}
+
+.mockup-right {
+    width: 30%;
+    background-color: #bdc3c7;
+}
+
+/* Teal/Blue Bottom Bar */
+.footer-bar {
+    background-color: #176385;
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 10px;
+    margin-top: 15px;
+}
+  
+
+
+  
+<body>
+
+    <div class="card-container">
+        <!-- Top Orange Bar -->
+        <div class="header-bar">
+            WELCOME
+        </div>
+
+        <!-- Middle Dark Blue Content Area -->
+        <div class="main-content">
+            <div class="heading-one">
+                Heading 1
+            </div>
+            
+            <p class="description">
+                Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue massa. Fusce posuere, magna sed pulvinar ultricies, purus lectus malesuada libero, sit amet commodo magna eros quis urna.
+            </p>
+
+            <!-- Placeholder for the inside graphics/layout -->
+            <div class="inner-mockup">
+                <div class="mockup-left">
+                    <div class="square-thumb"></div>
+                    <div class="square-thumb"></div>
+                    <div class="square-thumb"></div>
+                    <div class="square-thumb"></div>
+                </div>
+                <div class="mockup-right"></div>
+            </div>
+        </div>
+
+        <!-- Bottom Blue Bar -->
+        <div class="footer-bar">
+            Heading 2
+        </div>
+    </div>
+
+</body>
+</html>
+
